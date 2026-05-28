@@ -1,0 +1,8 @@
+{
+  "name": "历史材料分析题精练助手（五·四学制中国历史第二册）",
+  "description": "专为初中历史期末考试复习设计的材料分析题提分精练工具。涵盖隋唐、宋辽夏金元、明清三大历史时期，提供设问深度剖析、精准踩点批阅反馈、苏格拉底式启发提示和定制答题模板收藏。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
